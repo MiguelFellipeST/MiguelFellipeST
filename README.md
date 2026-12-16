@@ -26,6 +26,70 @@
 </div>
 
 <br>
+
+<h2 align="center">⭐ Featured Projects</h2>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MiguelFellipeST/POO-JogoIFMG">🎮 I Fight Monsters Game</a></h3>
+      <a href="https://www.youtube.com/watch?v=Sf3CotEy-7k">
+        <img src="https://img.youtube.com/vi/Sf3CotEy-7k/0.jpg" alt="I Fight Monsters Game demo" width="100%">
+      </a>
+      <p>A turn-based battle game inspired by Pokémon and set on the IFMG Bambuí campus, with animated sprites, collision detection and NPC interactions.</p>
+      <p><b>Java</b> · OOP · Game Dev</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MiguelFellipeST/ArvoreBmais">🌳 B+ Tree Visualizer</a></h3>
+      <a href="https://www.youtube.com/watch?v=Q_PDM4zifNM">
+        <img src="https://i.ytimg.com/vi/Q_PDM4zifNM/hqdefault.jpg" alt="B+ Tree Visualizer demo" width="100%">
+      </a>
+      <p>An interactive web app that simulates database indexing: insertion with node splits, removal with merge and redistribution, and range search, all drawn live.</p>
+      <p><b>Python</b> · Flask · Mermaid.js</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MiguelFellipeST/Trabalho-Final-Pokedex">📕 Pokédex</a></h3>
+      <a href="https://www.youtube.com/watch?v=1z4CmBzNnuI">
+        <img src="https://img.youtube.com/vi/1z4CmBzNnuI/0.jpg" alt="Pokédex demo" width="100%">
+      </a>
+      <p>A desktop Pokémon catalog built on a relational database, with JOIN queries, an MVC architecture, a holographic 3D tilt effect and scan sounds.</p>
+      <p><b>MySQL</b> · MVC · Databases</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MiguelFellipeST/ACO-Ant-Colony-Optimization">🐜 Ant Colony Optimization</a></h3>
+      <a href="https://www.youtube.com/watch?v=3oe5y90-e8g">
+        <img src="https://img.youtube.com/vi/3oe5y90-e8g/0.jpg" alt="Ant Colony Optimization demo" width="100%">
+      </a>
+      <p>An ACO metaheuristic that finds routes in graphs, with a visual interface, a graph generator in R and convergence and runtime analysis.</p>
+      <p><b>Python</b> · R · Metaheuristics</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MiguelFellipeST/N-Queens-Tabu-Search">👑 N-Queens with Tabu Search</a></h3>
+      <p align="center">
+        <a href="https://github.com/MiguelFellipeST/N-Queens-Tabu-Search">
+          <img src="https://raw.githubusercontent.com/MiguelFellipeST/N-Queens-Tabu-Search/main/N-Queens-Tabu-Search/resultado.png" alt="N-Queens solution" width="70%">
+        </a>
+      </p>
+      <p>Tabu Search for the N-Queens problem, with aspiration criteria, long-term memory and O(1) incremental evaluation, plus a pygame board with my own sprites.</p>
+      <p><b>Python</b> · Pygame · Metaheuristics</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MiguelFellipeST/AG-AssistenteHorarios">🧬 Schedule Assistant</a></h3>
+      <p>A genetic algorithm that turns a student's class schedule into a balanced weekly routine of sleep, study and free time, benchmarked against random search over 30 runs.</p>
+      <p><b>Python</b> · Genetic Algorithms</p>
+      <br>
+      <h3><a href="https://github.com/MiguelFellipeST/Compilador-xpp">⚙️ X++ Compiler</a></h3>
+      <p>A lexical and syntax analyzer for the X++ language, using recursive descent parsing, with line-accurate error reports and an automated test suite.</p>
+      <p><b>Java</b> · Compilers</p>
+    </td>
+  </tr>
+</table>
+
+<br>
 <hr>
 <div align="center">
   <img src="https://github.com/user-attachments/assets/cd3ee44b-47ba-4d10-8764-a5f7e6df4144" alt="OTHERSgif">
@@ -38,7 +102,3 @@
     <img src="https://github.com/user-attachments/assets/5cef4bfb-7038-476d-9597-e28c72eca268" alt="medium">
   </a>
 </div>
-
-
-
-
