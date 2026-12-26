@@ -23,6 +23,8 @@
   <a href="mailto:miguelfellipe2003@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-3FAC95?style=for-the-badge&logo=gmail&logoColor=white&labelColor=21181B" alt="Email"></a>
 </p>
 
+
+
 <br>
 
 <h1>⭐ Featured Projects</h1>
@@ -97,9 +99,27 @@
   </tr>
 </table>
 
-<br>
+<h1 align="center">🛠️ Tech Stack</h1>
 
-<h1 align="center">🌐 Let's Connect</h1>
+<p align="center"><samp><b>Languages</b></samp></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,java,cpp,c,py,js,ts,html,css,lua,r,mysql,latex" alt="C#, Java, C++, C, Python, JavaScript, TypeScript, HTML, CSS, Lua, R, MySQL, LaTeX">
+</p>
+
+<p align="center"><samp><b>Game Dev, Software &amp; Frameworks</b></samp></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=godot,unity,dotnet,flutter,django,flask,firebase,pytorch,visualstudio,vscode,git,github" alt="Godot, Unity, .NET, Flutter, Django, Flask, Firebase, PyTorch, Visual Studio, VS Code, Git, GitHub">
+</p>
+
+<p align="center"><samp><b>Art &amp; Design</b></samp></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ps,ai,ae,figma,blender" alt="Photoshop, Illustrator, After Effects, Figma, Blender">
+  <br>
+  <sub>+ Aseprite · Clip Studio Paint · CapCut</sub>
+</p>
+
+<hr>
+<h3 align="center">🌐 Let's Connect</h3>
 
 <p align="center">
   <samp>Software Developer · Game Dev · Digital Artist</samp>
@@ -108,12 +128,10 @@
 <p align="center">
   <a href="https://miguelfst.dev"><img src="https://miguelfst.dev/assets/compartilhar.png" alt="Miguel Teixeira's portfolio: miguelfst.dev" width="55%"></a>
   <br>
-  <sub>👆 Click the banner to visit my interactive portfolio</sub>
+  <sub>👆 Click the banner to visit my portfolio</sub>
 </p>
-
-<br>
-
-<h2 align="center">💬 Other Social Media</h2>
+<hr>
+<h3 align="center">💬 Other Social Media</h3>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/miguel-teixeira-4ba25826a/"><img src="https://github.com/user-attachments/assets/f9234b53-412a-456b-b6b6-451cf0fd46af" alt="linkedin"></a>
