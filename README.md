@@ -10,7 +10,9 @@
   <samp>
     Computer Engineering student at IFMG Bambuí, Brazil, working across software development and digital art, with a main focus on games. I build games from code to art: I program in Godot (C# and GDScript) and Java, and create the sprites, environments and animations in pixel art. I also work as a freelance illustrator.
     <br><br>
-    I'm part of <a href="https://i6solutions.com.br/">i6 Solutions</a>, the team that won 1st place at the IFMG Innovation Rally with <a href="https://i6solutions.com.br/projetos/frota-agil/">Frota Ágil</a>, a fleet management system. I'm currently developing an original pixel art game in Godot as my final-year project, and I'm open to internship opportunities in tech.
+  I'm currently developing an original pixel art game in Godot as my final-year project, and I'm open to internship opportunities in tech.
+    <br><br>
+  I'm also part of <a href="https://i6solutions.com.br/">i6 Solutions</a>, the team that won 1st place at the IFMG Innovation Rally with <a href="https://i6solutions.com.br/projetos/frota-agil/">Frota Ágil</a>, a fleet management system. 
   </samp>
 </h3>
 
