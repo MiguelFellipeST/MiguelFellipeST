@@ -8,7 +8,7 @@
 
 <h3>
   <samp>
-    Computer Engineering student at IFMG Bambuí, Brazil, working across software development and digital art, with a main focus on games. I build games from code to art: I program in Godot (C# and GDScript) and Java, and create the sprites, environments and animations in pixel art. I also work as a freelance illustrator.
+        Computer Engineering student at IFMG Bambuí, Brazil, focused on software development. I work with C#, Java, Python, TypeScript and SQL, building management systems, web applications, databases and games in Godot. I also create the pixel art for my own projects and work as a freelance illustrator.
     <br><br>
   I'm currently developing an original pixel art game in Godot as my final-year project, and I'm open to internship opportunities in tech.
     <br><br>
