@@ -56,7 +56,7 @@
         <img src="https://img.youtube.com/vi/Sf3CotEy-7k/0.jpg" alt="I Fight Monsters Game demo" width="100%">
       </a>
       <p>A turn-based battle game inspired by Pokémon and set on the IFMG Bambuí campus, with animated sprites, collision detection and NPC interactions.</p>
-      <p><b>Java</b> · OOP · Game Dev</p>
+      <p><a href="https://github.com/MiguelFellipeST/ArvoreBmais"><img src="https://img.shields.io/badge/View-code-FDCF46?style=for-the-badge&logo=github&logoColor=white&labelColor=21181B" alt="View code" align="right"></a><b>Python</b> · Flask · Mermaid.js</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/MiguelFellipeST/ArvoreBmais">🌳 B+ Tree Visualizer</a></h3>
@@ -64,7 +64,7 @@
         <img src="https://i.ytimg.com/vi/Q_PDM4zifNM/hqdefault.jpg" alt="B+ Tree Visualizer demo" width="100%">
       </a>
       <p>An interactive web app that simulates database indexing: insertion with node splits, removal with merge and redistribution, and range search, all drawn live.</p>
-      <p><b>Python</b> · Flask · Mermaid.js</p>
+      <p><a href="https://github.com/MiguelFellipeST/ArvoreBmais"><img src="https://img.shields.io/badge/View-code-FDCF46?style=for-the-badge&logo=github&logoColor=white&labelColor=21181B" alt="View code" align="right"></a><b>Python</b> · Flask · Mermaid.js</p>
     </td>
   </tr>
   <tr>
@@ -74,7 +74,7 @@
         <img src="https://img.youtube.com/vi/1z4CmBzNnuI/0.jpg" alt="Pokédex demo" width="100%">
       </a>
       <p>A desktop Pokémon catalog built on a relational database, with JOIN queries, an MVC architecture, a holographic 3D tilt effect and scan sounds.</p>
-      <p><b>MySQL</b> · MVC · Databases</p>
+      <p><a href="https://github.com/MiguelFellipeST/Trabalho-Final-Pokedex"><img src="https://img.shields.io/badge/View-code-FDCF46?style=for-the-badge&logo=github&logoColor=white&labelColor=21181B" alt="View code" align="right"></a><b>MySQL</b> · MVC · Databases</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/MiguelFellipeST/ACO-Ant-Colony-Optimization">🐜 Ant Colony Optimization</a></h3>
@@ -82,7 +82,7 @@
         <img src="https://img.youtube.com/vi/3oe5y90-e8g/0.jpg" alt="Ant Colony Optimization demo" width="100%">
       </a>
       <p>An ACO metaheuristic that finds routes in graphs, with a visual interface, a graph generator in R and convergence and runtime analysis.</p>
-      <p><b>Python</b> · R · Metaheuristics</p>
+      <p><a href="https://github.com/MiguelFellipeST/ACO-Ant-Colony-Optimization"><img src="https://img.shields.io/badge/View-code-FDCF46?style=for-the-badge&logo=github&logoColor=white&labelColor=21181B" alt="View code" align="right"></a><b>Python</b> · R · Metaheuristics</p>
     </td>
   </tr>
   <tr>
@@ -94,16 +94,16 @@
         </a>
       </p>
       <p>Tabu Search for the N-Queens problem, with aspiration criteria, long-term memory and O(1) incremental evaluation, plus a pygame board with my own sprites.</p>
-      <p><b>Python</b> · Pygame · Metaheuristics</p>
+      <p><a href="https://github.com/MiguelFellipeST/N-Queens-Tabu-Search"><img src="https://img.shields.io/badge/View-code-FDCF46?style=for-the-badge&logo=github&logoColor=white&labelColor=21181B" alt="View code" align="right"></a><b>Python</b> · Pygame · Metaheuristics</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/MiguelFellipeST/AG-AssistenteHorarios">🧬 Schedule Assistant</a></h3>
       <p>A genetic algorithm that turns a student's class schedule into a balanced weekly routine of sleep, study and free time, benchmarked against random search over 30 runs.</p>
-      <p><b>Python</b> · Genetic Algorithms</p>
+      <p><a href="https://github.com/MiguelFellipeST/AG-AssistenteHorarios"><img src="https://img.shields.io/badge/View-code-FDCF46?style=for-the-badge&logo=github&logoColor=white&labelColor=21181B" alt="View code" align="right"></a><b>Python</b> · Genetic Algorithms</p>
       <br>
       <h3><a href="https://github.com/MiguelFellipeST/Compilador-xpp">⚙️ X++ Compiler</a></h3>
       <p>A lexical and syntax analyzer for the X++ language, using recursive descent parsing, with line-accurate error reports and an automated test suite.</p>
-      <p><b>Java</b> · Compilers</p>
+      <p><a href="https://github.com/MiguelFellipeST/Compilador-xpp"><img src="https://img.shields.io/badge/View-code-FDCF46?style=for-the-badge&logo=github&logoColor=white&labelColor=21181B" alt="View code" align="right"></a><b>Java</b> · Compilers</p>
     </td>
   </tr>
     <tr>
