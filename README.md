@@ -32,6 +32,23 @@
 <h1>⭐ Featured Projects</h1>
 
 <table>
+
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/MiguelFellipeST/Typoad"><img src="https://raw.githubusercontent.com/MiguelFellipeST/Typoad/main/docs/demo.gif" alt="Typoad eating the letters you type" width="30%" align="right"></a>
+      <h3><a href="https://github.com/MiguelFellipeST/Typoad">🐸 Typoad</a> · VS Code extension</h3>
+      <p><b>Published on the Visual Studio Marketplace.</b></p>
+      <p>A pixel art pet toad that lives in the VS Code sidebar. Every letter you type falls into its mouth, and it grows from egg to tadpole to toad. It reacts to your code too: it gets sad when errors show up, celebrates when you fix them, jumps when you save and falls asleep when you stop.</p>
+      <p>I wrote the code and drew all the art. Breathing, jumping, blinking and chewing are done in code by shifting and stretching the pixels, so the base game needs only 16 images.</p>
+      <p><b>JavaScript</b> · VS Code Extension API · Canvas 2D · Pixel art</p>
+      <p>
+        <a href="https://marketplace.visualstudio.com/items?itemName=MiguelFSTeixeira.typoad"><img src="https://img.shields.io/badge/Install-VS%20Code%20Marketplace-A1EF8C?style=for-the-badge&labelColor=21181B" alt="Install from the VS Code Marketplace"></a>
+        <a href="https://github.com/MiguelFellipeST/Typoad"><img src="https://img.shields.io/badge/View-code-FDCF46?style=for-the-badge&logo=github&logoColor=white&labelColor=21181B" alt="View code"></a>
+      </p>
+    </td>
+  </tr>
+
+
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/MiguelFellipeST/POO-JogoIFMG">🎮 I Fight Monsters Game</a></h3>
