@@ -64,7 +64,7 @@
         <img src="https://i.ytimg.com/vi/Q_PDM4zifNM/hqdefault.jpg" alt="B+ Tree Visualizer demo" width="100%">
       </a>
       <p>An interactive web app that simulates database indexing: insertion with node splits, removal with merge and redistribution, and range search, all drawn live.</p>
-      <p><a href="https://github.com/MiguelFellipeST/ArvoreBmais"><img src="https://img.shields.io/badge/View-code-FDCF46?style=for-the-badge&logo=github&logoColor=white&labelColor=21181B" alt="View code" align="right"></a><b>Python</b> · Flask · Mermaid.js</p>
+      <p><a href="https://github.com/MiguelFellipeST/POO-JogoIFMG"><img src="https://img.shields.io/badge/View-code-FDCF46?style=for-the-badge&logo=github&logoColor=white&labelColor=21181B" alt="View code" align="right"></a><b>Python</b> · Flask · Mermaid.js</p>
     </td>
   </tr>
   <tr>
