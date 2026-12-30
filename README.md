@@ -56,7 +56,7 @@
         <img src="https://img.youtube.com/vi/Sf3CotEy-7k/0.jpg" alt="I Fight Monsters Game demo" width="100%">
       </a>
       <p>A turn-based battle game inspired by Pokémon and set on the IFMG Bambuí campus, with animated sprites, collision detection and NPC interactions.</p>
-      <p><a href="https://github.com/MiguelFellipeST/ArvoreBmais"><img src="https://img.shields.io/badge/View-code-FDCF46?style=for-the-badge&logo=github&logoColor=white&labelColor=21181B" alt="View code" align="right"></a><b>Python</b> · Flask · Mermaid.js</p>
+      <p><a href="https://github.com/MiguelFellipeST/POO-JogoIFMG"><img src="https://img.shields.io/badge/View-code-FDCF46?style=for-the-badge&logo=github&logoColor=white&labelColor=21181B" alt="View code" align="right"></a><b>Python</b> · Flask · Mermaid.js</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/MiguelFellipeST/ArvoreBmais">🌳 B+ Tree Visualizer</a></h3>
@@ -64,7 +64,7 @@
         <img src="https://i.ytimg.com/vi/Q_PDM4zifNM/hqdefault.jpg" alt="B+ Tree Visualizer demo" width="100%">
       </a>
       <p>An interactive web app that simulates database indexing: insertion with node splits, removal with merge and redistribution, and range search, all drawn live.</p>
-      <p><a href="https://github.com/MiguelFellipeST/POO-JogoIFMG"><img src="https://img.shields.io/badge/View-code-FDCF46?style=for-the-badge&logo=github&logoColor=white&labelColor=21181B" alt="View code" align="right"></a><b>Python</b> · Flask · Mermaid.js</p>
+      <p><a href="https://github.com/MiguelFellipeST/ArvoreBmais"><img src="https://img.shields.io/badge/View-code-FDCF46?style=for-the-badge&logo=github&logoColor=white&labelColor=21181B" alt="View code" align="right"></a><b>Python</b> · Flask · Mermaid.js</p>
     </td>
   </tr>
   <tr>
